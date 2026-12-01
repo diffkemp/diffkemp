@@ -231,3 +231,7 @@ There is a number of publications and talks related to DiffKemp:
   Malík, V., Šilling, P., Vojnar, T. (2022). Applying Custom Patterns in
   Semantic Equality Analysis. In: Koulali, MA., Mezini, M. (eds) Networked
   Systems. NETYS 2022.
+- ACM Transactions on Software Engineering (TOSEM)
+  [paper](https://dl.acm.org/doi/10.1145/3801958):  
+  V. Malík, T. Vojnar, F. Nečas. Automatically Checking Semantic Equivalence
+  between Versions of Large-Scale C Projects. ACM TOSEM, 35(12):1–44, 2026.
